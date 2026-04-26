@@ -1,0 +1,429 @@
+/* 共通 Start */
+*{
+	box-sizing: border-box;
+}
+html{
+	scroll-behavior: smooth;
+}
+a{
+	text-decoration: none;
+}
+p{
+	margin: 20px;
+	line-height: 1.8;
+}
+img{
+	max-width: 100%;
+	height: auto;
+}
+body {
+    font-family: "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+    background-color: #FAF8F0;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+
+.features, .services, .staff, .access {
+    padding: 10px 20px;
+    background-color: #FFF;
+  }
+
+.features h3, .services h3, .staff h3, .access h3 {
+    color: #336666;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+/* 共通 End */
+
+.site-header {
+    position: fixed;
+    background-color: #f7cf79;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 60px;
+	z-index: 10;
+}
+@media (min-width:768px) {
+	.site-header {
+        justify-content: space-between;
+        align-items: center;
+        height: auto;
+	}
+}
+.site-header .site-logo {
+    width: 100%;
+    font-size: 1.5em;
+	margin: 0;
+	padding: 15px 0 15px 15px;
+    color: #446655;
+  }
+@media (min-width:768px) {
+    .site-header .site-logo {
+		display: inline-block;
+		width: auto;
+	}
+}
+.site-header .navigation{
+	width: 100%;
+}
+@media (min-width:768px) {
+	.site-header .navigation{
+		width: auto;
+	}
+}
+.site-header .site-nav {
+	list-style: none; /* メニューの「・」をなくす　 */
+}
+.site-header .site-nav {
+	display: none; /* デフォルトではナビゲーションを非表示 */
+	padding: 0;
+	margin: 0;
+	background-color: #e78f7c;
+	border-bottom: 1px solid #ccc;
+}
+@media (min-width:768px) {
+	.site-header .site-nav {
+		display: block;
+		margin: 0;
+		border-bottom: none;
+		line-height: 0;
+	}
+}
+.site-header .site-nav__item a{
+	display: block; /* inlineからブロックにし、押せやすくなる */
+	padding: 20px;
+	border-top: 1px solid #ccc;
+	font-size: 15px;
+    background-color: #f7cf79;
+	color: #446655;
+}
+.site-header .site-nav__item a:hover{
+    background-color: #FFF;
+    color: #446655;
+}
+@media (min-width:768px) {
+	.site-header .site-nav__item a{	
+        border-top: none;
+        /* margin-left: 15px;
+        color: #446655; */
+        /* transition: color 0.3s ease; */
+    }
+    .site-header .site-nav__item a:hover{
+        background-color: #FFF;
+        color: #446655;
+    }
+}
+
+
+
+.hero {
+    background-image: url(./image/mv.jpg) ;
+	background-size: cover;
+	background-position: center;
+	display: flex;
+	align-items: center;
+	height: 700px;
+	width: auto;
+  }
+.container--large {
+    flex: 1 1 auto;
+    max-width: 600px;
+    padding-left: 8%;
+    justify-items: center;
+}
+.hero .container--a{
+    /* background-color: rgba(78, 78, 219, 0.335); */
+    height: auto;
+  }
+.hero__title_b {
+    color: #336666;
+    font-size: 50px;
+}
+.hero__title_s {
+    color: #336666;
+    font-size: 25px;
+    padding-top: 10px;
+}
+.hero__content {
+    font-size: 18px;
+    margin: 20px 0 20px;
+}
+.hero .container--b{
+    display: flex;
+    flex-direction: row;
+    padding: 50px 0;
+}
+.btn {
+    display: block;
+    /* margin: 10px auto; */
+    padding: 15px 20px;
+    border-radius: 6px;
+    /* background-color: #ef4714; */
+    color: #FFF;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    max-width: 200px;
+    transition: color 0.3s ease;
+
+}
+.btn:hover {
+    color: #ECE4D9;
+    /* background-color: #FFF; */
+}
+@media (min-width:768px) {
+	.hero{
+		height: 700px;
+	}
+}
+@media (min-width: 768px) {
+    /* .hero {
+      padding: 60px 40px;
+    }
+    .hero h2 {
+      font-size: 2em;
+    }
+    .hero p {
+      font-size: 1.1em;
+    } */
+    .btn {
+      display: inline-block;
+      margin: 0 10px;
+    }
+}
+
+
+.features {
+  padding: 40px 20px;
+  text-align: center;
+}
+.features-list {
+  display: flex;
+  flex-direction: column;
+  /* gap: 30px; */
+  align-items: center;
+}
+.feature-item {
+  max-width: 300px;
+}
+.feature-item img {
+    min-width: 170px;
+}
+/* PCレイアウト：横並びに切り替え */
+@media (min-width: 768px) {
+  .features-list {
+    flex-direction: row;
+    justify-content: center;
+    }
+  .feature-item img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.services{
+    padding: 40px 20px;
+    text-align: center;
+}
+.service-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+.service-card {
+    background-color: #FFF7E6;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}  
+.service-card:hover {
+    transform: translateY(-5px);
+}
+.service-cards {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+  }  
+.service-card img{
+    width: 90px;
+    height: auto;
+    margin-bottom: 5px;
+    /* object-fit: cover; */
+}
+.service-card h4{
+    font-size: 26px;
+    color: #446655;
+    margin-bottom: 10px;
+}
+.service-card p{
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+}
+/* PCレイアウト：横並びに切り替え */
+@media (min-width: 768px) {
+    .service-cards {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .service-card {
+      flex-basis: calc(50% - 10px);
+      max-width: calc(50% - 10px);
+    }
+  }
+
+
+.staff {
+  padding: 40px 20px;
+  text-align: center;
+}
+.staff p {
+  font-size: 1.2em;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 30px;
+}
+.staff-photo img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.access {
+    padding: 40px 20px;
+    text-align: center;
+  }  
+  .access p {
+    font-size: 1.1em;
+    color: #333;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+  .map iframe {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  .access-info h4 {
+    font-size: 1.1em;
+    color: #446655;
+    margin-top: 20px;
+  }
+  .access-info p {
+    font-size: 1em;
+    color: #333;
+    line-height: 1.6;
+  }
+
+
+.footer {
+    background-color: #ECE4D9;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9em;
+  }
+
+ 
+
+
+/* その他の設定　others */
+
+/* span要素でハンバーガーメニューを実現させる */
+/* hamburger icon */
+.site-header .navigation__toggle {
+	display: none; /* チェックボックスのみ非表示 */
+}
+.site-header .navigation__toggle-label{
+	position: absolute; /*　絶対配置を指定する値 */
+	display: block;  /*　ひとつのブロックとして認識され、コンテンツをひとつにまとめるための要素のこと */
+	top: 10px;  /*　位置の指定 */
+	right: 10px;  /*　位置の指定 */
+}
+.site-header .navigation__toggle-label span {
+	display: block;
+	width: 40px;
+	height: 40px;
+	background-color:  #f3ece0;
+	cursor: pointer; /* マウスホバー時にカーソルを指のマークに変更 */
+}
+/* ↓↓↓spanの四角中身の要素を極端に小さし、何も表示されなくなる↓↓↓ */
+.site-header .navigation__toggle-label span span{
+	display: block;
+	overflow: hidden;
+	width: 1px;
+	height: 1px;
+}
+ /*　↓↓↓ハンバガーのライン↓↓↓ */
+.site-header .navigation__toggle-label span span::before,
+.site-header .navigation__toggle-label span span::after,
+.site-header .navigation__toggle-label span::after {
+	position: absolute;
+	left: 10px;
+	content: "";
+	width: 20px;
+	height: 3px;
+	background-color: #336666;
+}
+ /*　↓↓↓1本目の線の位置指定↓↓↓ */
+.site-header .navigation__toggle-label span span::before {
+	top: 10px;
+}
+ /*　↓↓↓2本目の線の位置指定↓↓↓ */
+.site-header .navigation__toggle-label span span::after {
+	top: 18px;
+}
+ /*　↓↓↓3本目の線の位置指定↓↓↓ */
+.site-header .navigation__toggle-label span::after {
+	bottom: 10px;
+}
+/* ↓↓↓幅が 768px 以上 タブレットサイズになった場合「なし」↓↓↓ */
+@media (min-width:768px) {
+	.site-header .navigation__toggle-label{
+		display: none;
+	}
+}
+
+/* hamburger icon checked クリックされた場合 */
+.site-header input[type="checkbox"]:checked ~ .navigation__toggle-label span span::before {
+	top: 19px;
+	transform: rotate(-45deg);
+	-webkit-transform: rotate(-45deg);
+}
+ /*　↓↓↓2本目の線を消す↓↓↓ */
+.site-header input[type="checkbox"]:checked ~ .navigation__toggle-label span span::after{
+	display: none;
+}
+.site-header input[type="checkbox"]:checked ~ .navigation__toggle-label span::after {
+	top: 19px;
+	transform: rotate(45deg);
+	-webkit-transform: rotate(45deg);
+}
+
+/* スマホサイズの場合のhamburger switch　 */
+.site-header input[type="checkbox"]:checked ~ .site-nav {
+	display: block; /* チェックボックスにチェックが入っている場合にblock要素として表示 */
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+.site-header input[type="checkbox"]:checked ~ .site-nav__item {
+	flex: 1;
+	line-height: 0;
+}
+@media (min-width:768px) {
+	.site-header input[type="checkbox"]:checked ~ .site-nav,
+	.site-header input[type="checkbox"]~ .site-nav {
+		display: flex;
+		flex-direction: row;
+	}
+}
